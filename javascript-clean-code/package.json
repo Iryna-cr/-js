@@ -1,0 +1,13 @@
+{
+  "name": "javascript-clean-code",
+  "version": "1.0.0",
+  "description": "Приклад рефакторингу JavaScript-коду відповідно до стандартів чистого коду.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
